@@ -1,0 +1,22 @@
+# Air Meter: a mod for Conker's Bad Fur Day: Recompiled.
+
+[manifest]
+id = "conker_air_meter"
+version = "0.1.0"
+display_name = "Air Meter"
+description = """
+Adds an air bar at the top of the screen while Conker is underwater. It drains as his breath runs out and turns yellow, then red and flashing, before he starts to drown."""
+short_description = "An underwater air bar."
+authors = [ "CubicCanvas" ]
+game_id = "conker"
+minimum_recomp_version = "0.1.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "conker_air_meter"
+func_reference_syms_file = "../syms/conker.us.syms.toml"
+data_reference_syms_files = [ "../syms/conker.us.datasyms.toml" ]
+additional_files = []
