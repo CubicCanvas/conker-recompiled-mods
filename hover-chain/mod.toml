@@ -1,0 +1,39 @@
+# Hover Chain: a mod for Conker's Bad Fur Day: Recompiled.
+
+[manifest]
+id = "conker_hover_chain"
+version = "1.4.0"
+display_name = "Hover Chain"
+description = """
+Chain as many helicopter tail hovers as you like in one jump. Each hover lasts up to the vanilla 59 frames, \
+stops the moment you let go of A, and lifts exactly like the first. Landing resets the chain."""
+short_description = "Chain unlimited tail hovers in one jump."
+authors = [ "CubicCanvas" ]
+game_id = "conker"
+minimum_recomp_version = "0.1.0"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+
+[[manifest.config_options]]
+id = "repeat_start"
+name = "Hover Animation Start"
+description = "Where every hover starts and loops from in the tail animation, in eighths of its length. 0 is the game's own start."
+type = "Enum"
+options = [ "0", "1 of 8", "2 of 8", "3 of 8", "4 of 8", "5 of 8", "6 of 8", "7 of 8" ]
+default = "6 of 8"
+
+[[manifest.config_options]]
+id = "spin_gap"
+name = "Keep Spinning After Release"
+description = "How long the tail keeps spinning after you let go of A, so repeated presses look like one spin."
+type = "Enum"
+options = [ "Off", "Short", "Medium", "Long" ]
+default = "Medium"
+
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "conker_hover_chain"
+func_reference_syms_file = "../syms/conker.us.syms.toml"
+data_reference_syms_files = [ "../syms/conker.us.datasyms.toml" ]
+additional_files = []
